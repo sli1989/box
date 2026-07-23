@@ -1,29 +1,24 @@
 {
 "spider":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt",
 //git.yylx.win
+//gh.927223.xyz
 "wallpaper":"http://饭太硬.top/深色壁纸/api.php",
 
 "lives":[{"name":"develop202•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt","playerType":2,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
 {"name":"jn950•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
-{"name":"jn950•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/jn950/live/main/tv/ysp1.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
-{"name":"TianmuTNT•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/TianmuTNT/iptv/refs/heads/main/iptv.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
-{"name":"lalifeier•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/IPTV.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
+{"name":"Kimentanm•卡顿换源","type":0,"url":"https://gh.927223.xyz/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
 {"name":"Guovin•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
 {"name":"kimwang1978•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
-{"name":"YueChan•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/YueChan/Live/main/APTV.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
 {"name":"yoursmile66•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
 {"name":"fanmingming•IPV6•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u","playerType":1,"epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
 {"name":"iptv-org•卡顿换源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u","playerType":1,"ua": "okhttp/3.15","epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo": "https://epg.112114.xyz/logo/{name}.png"},
-{"name":"聚合直播源","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/Live.m3u","playerType":1},
-{"name":"Bili","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/youshandefeiyang/LiveRedirect/main/m3u/bilibili.m3u","playerType":1},
+{"name":"Bili","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/mursor1985/LIVE/main/bililive.m3u","playerType":1},
 {"name":"B站直播","type":0,"url":"https://sub.ottiptv.cc/bililive.m3u","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.4.0.0"},
-{"name":"斗鱼","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/douyuyqk.m3u","playerType":1},
-{"name":"斗鱼","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/douyu.m3u","playerType":1},
+{"name":"斗鱼","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/mursor1985/LIVE/main/douyuyqk.m3u","playerType":1},
 {"name":"斗鱼一起看","type":0,"url":"https://sub.ottiptv.cc/douyuyqk.m3u","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.4.0.0"},
 {"name":"YY轮播","type":0,"url":"https://sub.ottiptv.cc/yylunbo.m3u","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.4.0.0"},
-{"name":"YY轮播","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/douyu.m3u","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.4.0.0"},
-{"name":"虎牙","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/huyayqk.m3u","playerType":1},
-{"name":"虎牙","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/huya.m3u","playerType":1},
+{"name":"YY轮播","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/mursor1985/LIVE/main/yylunbo.m3u","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.4.0.0"},
+{"name":"虎牙","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/mursor1985/LIVE/main/huyayqk.m3u","playerType":1},
 {"name":"虎牙一起看","type":0,"url":"https://sub.ottiptv.cc/huyayqk.m3u","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.4.0.0"}
 ],
 
